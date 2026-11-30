@@ -54,6 +54,7 @@
 //  ["2600000000","SCOLOPAC","Broad-billed Sandpiper","阔嘴鹬","Calidris falcinellus",["2508itbird,"],["itlitl",""],"brbsan",1586],
 //  ["2600000000","SCOLOPAC","Little Stint","小滨鹬","Calidris minuta",["2604mobird,"],["morsnp",""],"litsti",1599],
 //  ["2600000000","GLAREOLI","Cream-colored Courser","沙色走鸻","Cursorius cursor",["2604mobird,"],["morsnp",""],"crccou1",1659],
+//  ["2600000000","STERCORA","South Polar Skua","南极贼鸥","Stercorarius maccormicki",["2612nmbird,"],["nmnmnm","","Grindstone Lake,Lincoln County","林肯郡格林德斯通湖"],"sopsku1",1777],
 //  ["2600000000","ALCIDAE ","Rhinoceros Auklet","角嘴海雀","Cerorhinca monocerata",[],["arb","1/2023,"],1804],
 //  ["2600000000","ALCIDAE ","Horned Puffin","角海鹦","Fratercula corniculata",[],["arb","1/2023,"],1806],
 //  ["2600000000","LARIDAE ","Whiskered Tern","须浮鸥","Chlidonias hybrida",["2604mobird,"],["morsnp",""],"whiter2",1771],
