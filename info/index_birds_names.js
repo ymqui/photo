@@ -1,6 +1,6 @@
 <!--
 //date
-var modTim = modTime("2026-11-08",10);
+var modTim = modTime("2026-11-29",10);
 
 //location urls
 var lurls = {arb:["","","",""],
@@ -681,6 +681,7 @@ var birds = myBirds([
     ["0605061103","TYRANNID","Eastern Kingbird","东王霸鹟","Tyrannus tyrannus",["220702_076","260627_127"],["debnwr","S114255213","papapa","S364396463",spot("L129756","Presque Isle SP,Erie")],5545],
     ["1905140827","TYRANNID","Cassin's Kingbird","卡氏王霸鹟","Tyrannus vociferans",["1905mxbird,26,30"],["mexmex","S163772320","El Pipila Monument,Guanajuato City,Guanajuato","mexmex","S163772686","Guanajuato City Bus Station,Guanajuato","瓜纳华托城汽车站"],5540],
     ["2005120940","TYRANNID","Scissor-tailed Flycatcher","剪尾王霸鹟","Tyrannus forficatus",["200512_006"],["mdmdmd","S163745781","Severn-Danza Park,Anne Arundel County","塞文丹扎公园"],5543],
+    ["2611291152","TYRANNID","Fork-tailed Flycatcher","叉尾王霸鹟","Tyrannus savana",["261129_177","261129_179"],["nynyny","S414110878","Mt. Loretto Unique Area,Richmond County","里士满郡洛雷托山独特区域"],"fotfly",5544],
     ["1507121038","TYRANNID","Western Kingbird","西王霸鹟","Tyrannus verticalis",["1507wbird,46","2504gtbird,104"],["cabake","S165004188","Beale Park","gtfelp","S226812699"],5542],
     ["1812071002","TYRANNID","Long-tailed Tyrant","长尾霸鹟","Colonia colonus",["1812crbird,92"],["crarol","S163932247"],"lottyr1",5512],
     ["1312251452","TYRANNID","Vermilion Flycatcher","朱红霸鹟","Pyrocephalus rubinus",["1312bbbird,3","2001txbirding,35","2208azbird,15"],["txbbnp","S167799354","Male","txsnwr","S163595749","Male","azazaz","S116518164",spot("L272736","Female and juveniles,Kennedy Park,Tucson")],5436],

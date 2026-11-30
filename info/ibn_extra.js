@@ -173,7 +173,6 @@
 //  ["2600000000","TYRANNID","Rufous Mourner","棕悲霸鹟","Rhytipterna holerythra",["2504gtbird,"],["gtmgtm",""],"rufmou1",5551],
 //  ["2600000000","TYRANNID","Stolid Flycatcher","憨蝇霸鹟","Myiarchus stolidus",["2512jmbird,"],["jamjam",""],"stofly1",5577],
 //  ["2600000000","TYRANNID","Bright-rumped Attila","亮腰阿蒂霸鹟","Attila spadiceus",["2504gtbird,"],["gtmgtm",""],"brratt1",5590],
-//  ["2600000000","TYRANNID","Fork-tailed Flycatcher","叉尾王霸鹟","Tyrannus savana",["2504gtbird,"],["gtmgtm",""],"fotfly",5544],
 //  ["2600000000","TYRANNID","Jamaican Pewee","牙买加绿霸鹟","Contopus pallidus",["2512jmbird,"],["jamjam",""],"jampew1",5418],
 //  ["2600000000","TYRANNID","Lesser Antillean Pewee","小安岛绿霸鹟","Contopus latirostris",["2608prbird,"],["prprpr",""],"leapew1",5419],
 //  ["2600000000","THAMNOPH","Plain Antvireo","淡色蚁鵙","Dysithamnus mentalis",["2504gtbird,"],["gtmgtm",""],"plaant1",4867],
