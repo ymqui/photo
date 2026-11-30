@@ -1,6 +1,6 @@
 <!--
 //date
-var modTim = modTime("2026-11-29",10);
+var modTim = modTime("2026-11-29");
 
 //location urls
 var lurls = {arb:["","","",""],
