@@ -115,6 +115,8 @@ function initAlbum(){
     this[1][i++]  = tmptxt1;
     this[0][i]    = "20261114_1";
     this[1][i++]  = urllink((url="https://youtube.com/shorts/AyD09HCbls0"),tmptxt2);
+    this[0][i]    = "20261205";
+    this[1][i++]  = urllink((url="https://youtube.com/shorts/YWaRYclbd3E"),tmptxt2);
 
     adddate(this);
 }
