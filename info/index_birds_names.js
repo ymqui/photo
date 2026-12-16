@@ -1186,6 +1186,7 @@ var birds = myBirds([
     ["1501031058","PARULIDA","Adelaide's Warbler","黄腹灰林莺","Setophaga adelaidae",["1501prbird,18"],["prprpr","S164772863",nps("cabo-rojo","Cabo Rojo NWR")],"adewar1",10362],
     ["2210300859","PARULIDA","Black-throated Grey Warbler","黑喉灰林莺","Setophaga nigrescens",["221030_161"],["mdmdmd","S121588250",nps("pisc","Immature,National Colonial Farm,Prince George's County"),"国家殖民农场"],"BTYWAR",10366],
     ["1509260856","PARULIDA","Black-throated Green Warbler","黑喉绿林莺","Setophaga virens",["1705ohio,16","1609vcbird,9","2504gtbird,121"],["usausa","S164084483",spot("L275986","Male,Magee Marsh Wildlife Area,Ottawa County,Ohio"),"usausa","S164258252",spot("L207476","Female,Wenlock WMA,Essex County,Vermont"),"gtfelp","S226812699","Female"],10370],
+//  ["2600000000","PARULIDA","Townsend's Warbler","黄眉林莺","Setophaga townsendi",[""],["papapa","S","Wyland Road,Belleville,Mifflin County","贝尔维尔镇怀兰路"],10367],
     ["1812050948","PARULIDA","Buff-rumped Warbler","黄腰王森莺","Myiothlypis fulvicauda",["1812crbird,57"],["crarol","S163930178"],"burwar1",10378],
     ["2504180754","PARULIDA","Golden-crowned Warbler","金冠王森莺","Basileuterus culicivorus",["2504gtbird,100,99"],["gtfelp","S226812699"],"gcrwar",10394],
     ["1708190825","PARULIDA","Canada Warbler","加拿大威森莺","Cardellina canadensis",["200525_027","170826_092"],["mdcocn","S165015084","Male,Riley's Lock","mdmwma","S164197944","Female"],10400],
